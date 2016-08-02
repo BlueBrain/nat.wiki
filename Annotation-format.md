@@ -42,7 +42,7 @@ Every curated paper is associated with a .pcr file. The content of this file is 
 *   VALUES: {"type":"compounded", "valuesLst":list of VALUES}  
 
 **PARAMETER_REFERENCE**: {"instanceId":string, "paramTypeId":string}
-
+<br><br><br>
 ## **Fields definition**
 
 **ANNOTATION**:
