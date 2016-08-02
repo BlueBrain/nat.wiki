@@ -1,4 +1,4 @@
-Every curated paper is associated with a .pcr file (see <ac:link><ri:page ri:content-title="Using the curator - Overview"></ri:page></ac:link>). The content of this file is a a JSON representation of a list of ANNOTATION objects.
+Every curated paper is associated with a .pcr file. The content of this file is a a JSON representation of a list of ANNOTATION objects.
 
 ## **Objects definition**
 
@@ -54,6 +54,8 @@ Every curated paper is associated with a .pcr file (see <ac:link><ri:page ri:con
 *   <span style="color: rgb(0,0,0);">authors: List of the users that created and/or modified this annotation.</span><span style="color: rgb(0,0,0);">  
     </span>
 *   <span style="color: rgb(0,0,0);">experimentProperties: Object of type EXP_PROPERTIES which defines a list a key:value items describing experimental features necessary to interpret adequately the value of the evaluated parameter.</span>
+
+</BR></BR>
 
 <span style="color: rgb(0,0,0);">**PARAMETER**:</span>
 
@@ -163,5 +165,3 @@ Every curated paper is associated with a .pcr file (see <ac:link><ri:page ri:con
 
 *   instanceId: Value of the id field of a PARAMETER object.
 *   paramTypeId: <span style="color: rgb(0,0,0);">Value of the typeId associated with this parameter.</span>
-
-**NOTE**: This definitions covers all the items specified in <ac:link><ri:page ri:content-title="Biomedical annotated corpora &amp; softwares" ri:space-key="NLP"><ac:plain-text-link-body></ac:plain-text-link-body></ri:page></ac:link>except for the date, which would require creating a list of (author, date) sets corresponding to every modification of the date. Such a solution seems cumbersome. If needed, modification dates can be retrieved indirectly through the GIT history of the .pcr file.
