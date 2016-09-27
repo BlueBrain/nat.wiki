@@ -39,7 +39,7 @@ Every curated paper is associated with a .pcr file. The content of this file is 
 **VALUES**: VALUES can be used to define series of values or eventually single values (i.e., using unitary length lists). The definition of the VALUES object is depending on the value of the "type" argument and is as follow:
 
 *   VALUES: {"type":"simple", "values":list of floats, "unit":string, "statistic":STATISTIC}
-*   VALUES: {"type":"compounded", "valuesLst":list of VALUES}  
+*   VALUES: {"type":"compound", "valuesLst":list of VALUES}  
 
 **PARAMETER_REFERENCE**: {"instanceId":string, "paramTypeId":string}
 <br><br><br>
@@ -152,12 +152,12 @@ Every curated paper is associated with a .pcr file. The content of this file is 
 
 **VALUES:**
 
-*   With type == "simple": Used for values that are defined by a single standalone variable (as opposed to compounded values).  
+*   With type == "simple": Used for values that are defined by a single standalone variable (as opposed to compound values).  
 
     *   "values": List of floats holding the measured values.
     *   "unit": Unit for the values.
     *   "statistic": Object of type STATISTIC defining whether the values are direct measurements (then it take the value of "raw") or if a statistic was used to obtain the values from the original sample of measurements (then it take the name of the statistic).
-*   With type == "compounded": For values that are compounded, that is, that are in fact a mixture of different values. We see these types for example when a mean value is reported along with its standard error and the size of the sample. It makes no sense to report the standard error or the sample size as a standalone values. Similarly, important information is lost if we report only the mean values. This set of values are forming a unity and this unity can be preserved by defining them using the compounded type.  
+*   With type == "compound": For values that are compound, that is, that are in fact a mixture of different values. We see these types for example when a mean value is reported along with its standard error and the size of the sample. It makes no sense to report the standard error or the sample size as a standalone values. Similarly, important information is lost if we report only the mean values. This set of values are forming a unity and this unity can be preserved by defining them using the compound type.  
 
     *   "valueLst": List of VALUES objects that forms a logical ensemble to described a specific set of measurement (e.g., a mean and its standard deviation).
 
