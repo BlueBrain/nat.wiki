@@ -180,11 +180,11 @@ Leak ionic current
 <tr>
 <td>Low threshold calcium T-current</td>
 <td>BBP_nlx_0011</td>
-<td>Low-threshold inactivating, transient calcium current [NeuronDB: I T low threshold].</td></tr>
+<td>Low-threshold inactivating, transient calcium current. Blocked by the non-specific channel blocker Ni2+ [NeuronDB: I T low threshold].</td></tr>
 <tr>
 <td>Slow high threshold calcium current</td>
 <td>BBP_nlx_0012</td>
-<td>High-threshold slow or non-inactivating calcium current [NeuronDB: I L high threshold].</td></tr>
+<td>High-threshold slow or non-inactivating calcium current. L-type current. Also known as the dihydropyridine channel, or DHP channel. This channel has four subunits: Cav1.1, Cav1.2, Cav1.3, Cav1.4. Blocked by nimodipine. [NeuronDB: I L high threshold]</td></tr>
 <tr>
 <td>q- and p-type calcium current</td>
 <td>BBP_nlx_0013</td>
