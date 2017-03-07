@@ -90,7 +90,7 @@ Every curated paper is associated with a .pcr file. The content of this file is 
     *   width, length: Size of the region of interest, in normalized coordinate space.  
 
 *   With type == "null":
-    *   Takes no arguments. Used to integrate data that are not related to a publication.
+    *   Takes no argument. Used to integrate data that are not related to a publication.
 
 **TAG and REQUIRED_TAG**: Tags comes from the <a>Neurolex</a> ontology. ID and names are as defined in this ontology.
 
