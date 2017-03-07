@@ -17,6 +17,7 @@ Every curated paper is associated with a .pcr file. The content of this file is 
 *   LOCALIZER: {"type":"table", "no": string, "noRow": None or int, "noCol": None or int}
 *   LOCALIZER: {"type":"equation", "no": string, "equation": None or Python code string}
 *   LOCALIZER: {"type":"position", "noPage": int, "x":float , "y":float, "width":float, "height":float}
+*   LOCALIZER: {"type":"null"}
 
 **PARAM_DESC**: The definition of PARAM_DESC object is depending on the value of the "type" argument and is as follow:
 
