@@ -89,6 +89,9 @@ Every curated paper is associated with a .pcr file. The content of this file is 
     *   x, y : Position of the top-left corner of a rectangle defining the region of interest. We are using <span class="comment">normalized coordinates: (0,0) is top-left of the page, (1,1) is bottom-right.</span>
     *   width, length: Size of the region of interest, in normalized coordinate space.  
 
+*   With type == "null":
+    *   Takes no arguments. Used to integrate data that are not related to a publication.
+
 **TAG and REQUIRED_TAG**: Tags comes from the <a>Neurolex</a> ontology. ID and names are as defined in this ontology.
 
 *   <span style="color: rgb(0,0,0);">id : Neurolex unique ID corresponding to this tag.</span><span style="color: rgb(255,0,0);">  
