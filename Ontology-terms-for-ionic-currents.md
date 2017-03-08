@@ -223,7 +223,10 @@ Leak ionic current
 <td>Medium calcium-dependent AHP potassium (SK) current</td>
 <td>BBP_nlx_0024</td>
 <td>Apamin-sensitive SK (Small-K+ conductance) current causing medium (vs. slow or fast) AHP.</td></tr>
-
+<tr>
+<td>GABA-related cloride current</td>
+<td>BBP_nlx_0027</td>
+<td>Chloride current through GABA_A receptor.</td></tr>
 
 </tbody></table>
 <p>&nbsp;</p>
