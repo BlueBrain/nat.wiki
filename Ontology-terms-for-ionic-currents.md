@@ -34,6 +34,8 @@ Inward rectifier (h-type) current</div></div></div></li></ul></li></ul></li>
 Choride current</div></div></div>
 <ul>
 <li>
+GABA-related cloride current</div></div></div></li>
+<li>
 Calcium activated chloride current</div></div></div></li></ul></li>
 <li>
 Potassium current</div></div></div>
